@@ -131,7 +131,7 @@ jobs:
           gh release create "x-ipa${i}" \
             --repo "$GITHUB_REPOSITORY" \
             --title "${DISPLAY_NAME}_${APP_VERSION}" \
-            --draft \
+            --latest \
             "$IPA_NAME"
 
       - name: Job Summary
